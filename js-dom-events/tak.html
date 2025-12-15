@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Counter</title>
+</head>
+<body>
+
+    <button id="azalt">Azalt</button>
+    <span id="say">0</span>
+    <button id="artir">Artır</button>
+    <button id="sifirla">Sıfırla</button>
+
+    <script>
+        let say = 0;
+
+        let span = document.getElementById("say");
+        let artir = document.getElementById("artir");
+        let azalt = document.getElementById("azalt");
+        let sifirla = document.getElementById("sifirla");
+
+        artir.onclick = function () {
+            say++;
+            span.innerText = say;
+        }
+
+        azalt.onclick = function () {
+            say--;
+            span.innerText = say;
+        }
+
+        sifirla.onclick = function () {
+            say = 0;
+            span.innerText = say;
+        }
+    </script>
+
+</body>
+</html>
